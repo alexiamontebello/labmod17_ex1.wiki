@@ -48,11 +48,10 @@ CREAZIONE PARTE INFERIORE DEL MANICO
  ![](https://github.com/alexiamontebello/labmod17_ex1/blob/master/img/tutorial/872634%20(12).PNG) 
 - Modellare la parte inferiore dell'oggetto usando come "stampo" la curva della semisfera, aiutandosi anche con la foto come riferimento per le dimensioni (selezionare il manico-Compound Objects-Boolean-Subtract-Add Operands-selezionare la semisfera-cancellare la parte in eccesso del manico)
 
-![](https://github.com/alexiamontebello/labmod17_ex1/blob/master/img/tutorial/872634%20(13).PNG)
+
 CREAZIONE DEI FORI DEL MANICO E DELLA SEMISFERA  
 - Creare un cilindro della dimensione del foro da realizzare (Create-Standard Primitives-Cylinder)
 
-![](https://github.com/alexiamontebello/labmod17_ex1/blob/master/img/tutorial/872634%20(14).PNG)
 - Modellare la dimensione del cilindro usando come riferimento l’immagine e realizzare i fori (Scale-selezionare la semisfera o il manico-Compound Object-Boolean-Subtract-Add Operands-selezionare il cilindro)
 
-![](https://github.com/alexiamontebello/labmod17_ex1/blob/master/img/tutorial/872634%20(15).PNG)
+
